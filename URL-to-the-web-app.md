@@ -1,1 +1,0 @@
-[URL to the web app](http://webserveralb-742770521.ap-southeast-1.elb.amazonaws.com/phpmyadmin/)
